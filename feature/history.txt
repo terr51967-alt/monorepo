@@ -1,0 +1,26 @@
+ 1095  mkdir feature
+ 1096  ls -al
+ 1097  cd feature/
+ 1098  git init 
+ 1099  git remote add origin git@github.com:terr51967-alt/feature.git
+ 1100  git fetch origin 
+ 1101  git checkout main 
+ 1102  git branch -a
+ 1103  ls -al
+ 1104  git checkout -b feature
+ 1105  git branch -a
+ 1106  echo "add README.md" > README.md
+ 1107  ls -al
+ 1108  git add README.md 
+ 1109  git status 
+ 1110  git commit -m "add README.md"
+ 1111  git status 
+ 1112  git log
+ 1113  git push origin 
+ 1114  git push --set-upstream origin feature 
+ 1115  git commit --amend 
+ 1116  git log
+ 1117  git checkout main 
+ 1118  git merge feature main 
+ 1119  git log --oneline 
+ 1120  history > history.txt
